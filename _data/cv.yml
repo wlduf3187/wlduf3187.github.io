@@ -1,14 +1,15 @@
 cv:
   name: Jiyeol Oh
-  location: Daejeon, Republic of Korea
+  label: Postdoctoral Researcher
+  location: Daejeon, South Korea
   email: wlduf3187@kaist.ac.kr
-  website: https://acl.kaist.ac.kr/
+  website: https://wlduf3187.github.io/
   social_networks:
     - network: Google Scholar
       username: qVTMkrUAAAAJ
 
   sections:
-    research_interests:
+    Research Interests:
       - label: Vehicle Dynamics and Control
         details: >-
           Autonomous driving (risk assessment, path planning, path tracking);
@@ -26,7 +27,13 @@ cv:
           Axle load optimization; weight distribution hitch; trailer sway
           & swing detection and mitigation
 
-    education:
+    Experience:
+      - company: KAIST
+        position: Postdoctoral Researcher
+        start_date: 2026-08
+        end_date: present
+
+    Education:
       - institution: KAIST
         area: Mechanical Engineering
         degree: Ph.D.
@@ -34,7 +41,7 @@ cv:
         end_date: 2026-08
         highlights:
           - "Dissertation: Open-Loop System Optimization of Light Vehicle-Trailer Combinations for Improving Stability and Maneuverability"
-          - "Advisor: Prof. Seibum Choi"
+          - "Advisor: Prof. Seibum B. Choi"
       - institution: KAIST
         area: Mechanical Engineering
         degree: M.S.
@@ -42,92 +49,75 @@ cv:
         end_date: 2022-02
         highlights:
           - "Thesis: Torque Distribution Strategy of a In-Wheel-Motored Vehicle based on Tire-Vehicle Interactive Model"
-          - "Advisor: Prof. Seibum Choi"
+          - "Advisor: Prof. Seibum B. Choi"
       - institution: KAIST
         area: Mechanical Engineering
         degree: B.S.
         start_date: 2015-03
         end_date: 2020-02
 
-    publications:
-      - title: Optimal tongue weight selection criteria for light vehicle-trailer combinations
-        authors:
-          - Jiyeol Oh
-          - Seibum Choi
-        journal: Vehicle System Dynamics
-        date: 2025
+    Publications:
       - title: Operating principles of weight distribution hitches and their impact on handling characteristics of vehicle-trailer systems
-        authors:
-          - Jiyeol Oh
-          - Seibum Choi
-        journal: Vehicle System Dynamics
+        authors: [Jiyeol Oh, Seibum B. Choi]
+        journal: Vehicle System Dynamics, pp. 1-27 (published online)
+        publisher: Jiyeol Oh and Seibum B. Choi, Vehicle System Dynamics, pp. 1-27 (published online) # shown on the web page only
+        doi: 10.1080/00423114.2026.2652445
+        url: https://doi.org/10.1080/00423114.2026.2652445
         date: 2026
-      - title: Design of a Sensorless Trailer Anti-Lock Braking System Based on Trailer Swing Detection
-        authors:
-          - Semin Jeong
-          - Jiyeol Oh
-          - Seibum Choi
-        journal: 2026 American Control Conference (ACC)
+      - title: Optimal tongue weight selection criteria for light vehicle-trailer combinations
+        authors: [Jiyeol Oh, Seibum B. Choi]
+        journal: Vehicle System Dynamics, 63(12), pp. 2347-2370
+        publisher: Jiyeol Oh and Seibum B. Choi, Vehicle System Dynamics, 63(12), pp. 2347-2370
+        doi: 10.1080/00423114.2024.2415466
+        url: https://doi.org/10.1080/00423114.2024.2415466
+        date: 2025
+      - title: Modal family classification for vehicle-trailer-driver lateral dynamics
+        authors: [Jiyeol Oh, Haewoo Lee, Seibum B. Choi]
+        journal: 2026 International Conference on Control, Automation and Systems (ICCAS), Sapporo, Japan
+        publisher: Jiyeol Oh, Haewoo Lee, and Seibum B. Choi, 2026 International Conference on Control, Automation and Systems (ICCAS), Sapporo, Japan
+        doi: 10.23919/iccas71419.2026.11813854
+        url: https://doi.org/10.23919/iccas71419.2026.11813854
         date: 2026
-      - title: Lateral Dynamics Modeling of General n-unit Combination Vehicles via Constraint Augmentation
-        authors:
-          - Jiyeol Oh
-          - Haewoo Lee
-          - Seibum Choi
-        journal: 2026 IEEE Conference on Decision and Control (CDC)
-        date: 2026
-      - title: Efficient Collision Avoidance Trajectory Optimization for Autonomous Vehicles based on Multiple Time Constants Point Mass Model
-        authors:
-          - Haewoo Lee
-          - Jiyeol Oh
-          - Seibum Choi
-        journal: Vehicle System Dynamics (under review)
-        date: 2026
-      - title: Modal Family Classification for Vehicle-Trailer-Driver Lateral Dynamics
-        authors:
-          - Jiyeol Oh
-          - Haewoo Lee
-          - Seibum Choi
-        journal: 2026 International Conference on Control, Automation and Systems (ICCAS) (under review)
-        date: 2026
-      - title: "Modal Analysis Framework for Vehicle-Trailer Lateral Dynamics: Mode Classification, Tracking, and Analysis"
-        authors:
-          - Jiyeol Oh
-          - Haewoo Lee
-          - Jinhwan Jeon
-          - Seibum Choi
-        journal: Vehicle System Dynamics (in progress)
+      - title: Design of a sensorless trailer anti-lock braking system based on trailer swing detection
+        authors: [Semin Jeong, Jiyeol Oh, Seibum B. Choi]
+        journal: 2026 American Control Conference (ACC), New Orleans, LA, USA
+        publisher: Semin Jeong, Jiyeol Oh, and Seibum B. Choi, 2026 American Control Conference (ACC), New Orleans, LA, USA
         date: 2026
 
-    research_projects:
-      - company: Hyundai Motor Company
-        position: Project Lead
+    # Titles only: no authors or venues while a manuscript is under review.
+    Manuscripts Under Review:
+      - bullet: Retarder anti-lock braking system for heavy-duty tractor-semitrailers
+      - bullet: "Modal analysis framework for vehicle-trailer lateral dynamics: mode classification, tracking, and analysis"
+      - bullet: Efficient collision avoidance trajectory optimization for autonomous vehicles based on multiple time constants point mass model
+      - bullet: Localized update of lane-level HD maps using G1 continuous arc splines
+      - bullet: Hierarchical dynamic confidence accumulation for multi-session HD map fusion
+
+    Projects:
+      - name: Development of Control Algorithm for Enhanced Stability in Tow-Mode of xEV
         start_date: 2024-03
         end_date: 2026-07
         highlights:
-          - "Project: Development of Control Algorithm for Enhanced Stability in Tow-Mode of xEV"
-          - "PI: Prof. Seibum Choi"
+          - "Sponsor: Hyundai Motor Company"
+          - "Role: Project Lead (PI: Prof. Seibum B. Choi)"
           - "Contributions: Parameter & state estimation; vehicle-trailer stability index development; trailer sway and swing detection and mitigation"
-      - company: Ministry of Trade, Industry and Energy (MOTIE)
-        position: Project Lead
+      - name: Development of Lv.4+ Autonomous Driving Vehicle Platform for Point-to-Point Driving to Logistics Centers for Heavy Trucks
         start_date: 2022-04
         end_date: present
         highlights:
-          - "Project: Development of Lv.4+ Autonomous Driving Vehicle Platform for Point-to-Point Driving to Logistics Centers for Heavy Trucks"
-          - "PI: Prof. Seibum Choi"
-          - "Contributions: Parameter estimation; fault diagnosis and fault-tolerant control; Minimal Risk Maneuver (MRM) strategy development"
-      - company: Hyundai Motor Company
-        position: Research Assistant
+          - "Sponsor: Ministry of Trade, Industry and Energy (MOTIE)"
+          - "Role: Project Lead (PI: Prof. Seibum B. Choi)"
+          - "Contributions: Parameter estimation; fault diagnosis and fault-tolerant control; minimal risk maneuver (MRM) strategy development"
+      - name: Driver-Customized Acceleration/Deceleration Pattern Derivation
         start_date: 2020-09
         end_date: 2021-08
         highlights:
-          - "Project: Driver-Customized Acceleration/Deceleration Pattern Derivation"
-          - "PI: Prof. Seibum Choi"
+          - "Sponsor: Hyundai Motor Company"
+          - "Role: Research Assistant (PI: Prof. Seibum B. Choi)"
           - "Contributions: Driver-specific feature extraction based on Discrete Wavelet Transform (DWT)"
 
-    skills:
+    Technical Skills:
       - label: Software
-        details: MATLAB, Simulink, CarSim
+        details: MATLAB, Simulink, CarSim, TruckSim
       - label: Programming
         details: Python
       - label: Languages
