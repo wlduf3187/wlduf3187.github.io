@@ -86,11 +86,11 @@ cv:
 
     # Title, venue and my author position only (no co-author names) while a manuscript is under review.
     Manuscripts Under Review:
-      - bullet: Retarder anti-lock braking system for heavy-duty tractor-semitrailers, submitted to International Journal of Automotive Technology (first author)
-      - bullet: "Modal analysis framework for vehicle-trailer lateral dynamics: mode classification, tracking, and analysis, submitted to Vehicle System Dynamics (first author)"
-      - bullet: Efficient collision avoidance trajectory optimization for autonomous vehicles based on multiple time constants point mass model, submitted to Vehicle System Dynamics (second author)
-      - bullet: Localized update of lane-level HD maps using G1 continuous arc splines, submitted to IEEE Transactions on Intelligent Vehicles (fourth author)
-      - bullet: Hierarchical dynamic confidence accumulation for multi-session HD map fusion, submitted to IEEE Intelligent Vehicles Symposium (IV) 2027 (second author)
+      - bullet: '"Retarder anti-lock braking system for heavy-duty tractor-semitrailers," submitted to International Journal of Automotive Technology (**first author**)'
+      - bullet: '"Modal analysis framework for vehicle-trailer lateral dynamics: mode classification, tracking, and analysis," submitted to Vehicle System Dynamics (**first author**)'
+      - bullet: '"Efficient collision avoidance trajectory optimization for autonomous vehicles based on multiple time constants point mass model," submitted to Vehicle System Dynamics (**second author**)'
+      - bullet: '"Localized update of lane-level HD maps using G1 continuous arc splines," submitted to IEEE Transactions on Intelligent Vehicles (**fourth author**)'
+      - bullet: '"Hierarchical dynamic confidence accumulation for multi-session HD map fusion," submitted to IEEE Intelligent Vehicles Symposium (IV) 2027 (**second author**)'
 
     Projects:
       - name: Development of Control Algorithm for Enhanced Stability in Tow-Mode of xEV

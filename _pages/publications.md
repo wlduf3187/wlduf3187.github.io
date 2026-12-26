@@ -27,7 +27,7 @@ nav_order: 1
 
 <ul>
   {% for entry in site.data.cv.cv.sections["Manuscripts Under Review"] %}
-  <li>{{ entry.bullet }}</li>
+  <li>{{ entry.bullet | markdownify | remove: '<p>' | remove: '</p>' }}</li>
   {% endfor %}
 </ul>
 
