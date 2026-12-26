@@ -50,12 +50,18 @@ def publication(entry):
     return f"\\item {authors}, ``{title},'' {tex(entry['journal'])}, {entry['date']}.\n"
 
 
+def markdown(text):
+    """Turn the Markdown used in "bullet" entries ("quotes" and **bold**) into LaTeX."""
+    text = re.sub(r'"([^"]*)"', r"``\1''", text)
+    return re.sub(r"\*\*(.+?)\*\*", r"\\textbf{\1}", text)
+
+
 def section(title, entries):
     out = [f"\\section*{{{tex(title)}}}\n"]
     if title == "Publications":
         out += ["\\begin{enumerate}"] + [publication(e) for e in entries] + ["\\end{enumerate}\n"]
     elif "bullet" in entries[0]:
-        out.append(bullets([e["bullet"] for e in entries]))
+        out.append(markdown(bullets([e["bullet"] for e in entries])))
     elif "label" in entries[0]:
         out += ["\\begin{itemize}"]
         out += [f"\\item \\textbf{{{tex(e['label'])}:}} {tex(e['details'])}" for e in entries]
