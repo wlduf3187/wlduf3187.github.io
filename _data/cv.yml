@@ -84,6 +84,13 @@ cv:
         publisher: Semin Jeong, Jiyeol Oh, and Seibum B. Choi, 2026 American Control Conference (ACC), New Orleans, LA, USA
         date: 2026
 
+    Domestic Conferences:
+      - bullet: '**Jiyeol Oh** and Seibum B. Choi, "Comparative analysis of actuator effectiveness for vehicle-trailer sway control," 2026 KSAE Autumn Conference, Yeosu, South Korea, 2026 (in Korean)'
+      - bullet: 'Semin Jeong, **Jiyeol Oh**, and Seibum B. Choi, "Trailer swing detection algorithm considering sensorless environment," 2025 KSAE Autumn Conference, Busan, South Korea, 2025 (in Korean)'
+      - bullet: '**Jiyeol Oh**, Seibum B. Choi, and Sanghun Jung, "Bandpass filter-based vehicle mass estimation algorithm," 2024 KSAE Autumn Conference, Jeju, South Korea, 2024 (in Korean)'
+      - bullet: '**Jiyeol Oh** and Seibum B. Choi, "Anti-lock braking system for heavy-duty truck with auxiliary braking system," 2023 KSAE Daejeon-Sejong-Chungcheong Branch Spring Conference, Gongju, South Korea, 2023 (in Korean)'
+      - bullet: '**Jiyeol Oh** and Seibum B. Choi, "Yaw rate control of a in-wheel-motored vehicle based on tire-vehicle interactive model," 2022 KSAE Spring Conference, Busan, South Korea, 2022 (in Korean)'
+
     # Title, venue and my author position only (no co-author names) while a manuscript is under review.
     Manuscripts Under Review:
       - bullet: '"Retarder anti-lock braking system for heavy-duty tractor-semitrailers," submitted to International Journal of Automotive Technology (**first author**)'
@@ -114,6 +121,12 @@ cv:
           - "Sponsor: Hyundai Motor Company"
           - "Role: Research Assistant (PI: Prof. Seibum B. Choi)"
           - "Contributions: Driver-specific feature extraction based on Discrete Wavelet Transform (DWT)"
+
+    Teaching Experience:
+      - bullet: "**Teaching Assistant**, ME617 Advanced Vehicle Control Design, KAIST, Fall 2025"
+      - bullet: "**Teaching Assistant**, ME576 Vehicle Dynamics and Control, KAIST, Spring 2025"
+      - bullet: "**Teaching Assistant**, ME460 Automatic Control, KAIST, Spring 2021"
+      - bullet: "**Teaching Assistant**, ME361 Modeling and Control of Engineering Systems, KAIST, Fall 2020"
 
     Technical Skills:
       - label: Software
