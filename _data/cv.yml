@@ -34,6 +34,10 @@ cv:
         position: Postdoctoral Researcher
         start_date: 2026-08
         end_date: present
+      - company: Samsung Electronics
+        position: Intern, CAD-based mechanical design
+        start_date: Jan 2019
+        end_date: Feb 2019
 
     Education:
       - institution: KAIST
