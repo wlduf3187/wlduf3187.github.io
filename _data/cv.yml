@@ -14,18 +14,20 @@ cv:
         details: >-
           Autonomous driving (risk assessment, path planning, path tracking);
           integrated chassis control (ABS, ESC, torque vectoring);
-          parameter & state estimation; steady-state analysis
-          (handling diagram, region of attraction estimation)
+          parameter & state estimation; fault detection and isolation;
+          steady-state analysis (handling diagram, region of attraction
+          estimation)
       - label: Control Theory
         details: >-
-          Nonlinear stability analysis (bifurcation theory); modal analysis
+          Optimal control; robust and adaptive control (LMIs, H-infinity
+          control, disturbance observer); nonlinear stability analysis
+          (bifurcation theory, finite-time Lyapunov exponents); modal analysis
           (mode classification and tracking, modal controllability and
-          observability); robust and adaptive control (LMIs, H-infinity
-          control, disturbance observer)
+          observability)
       - label: Vehicle-Trailer
         details: >-
-          Axle load optimization; weight distribution hitch; trailer sway
-          & swing detection and mitigation
+          Axle load optimization; trailer sway & swing detection,
+          classification, and mitigation
 
     Experience:
       - company: KAIST
@@ -127,6 +129,14 @@ cv:
       - bullet: "**Teaching Assistant**, ME576 Vehicle Dynamics and Control, KAIST, Spring 2025"
       - bullet: "**Teaching Assistant**, ME460 Automatic Control, KAIST, Spring 2021"
       - bullet: "**Teaching Assistant**, ME361 Modeling and Control of Engineering Systems, KAIST, Fall 2020"
+
+    Mentoring Experience:
+      - bullet: "**Mentor**, undergraduate research students (supervisor: Prof. Jihun Han), KAIST, Dec 2026 – Present"
+      - bullet: "**Mentor**, Semin Jeong, graduate student (supervisor: Prof. Seibum B. Choi), KAIST, 2025 – Present"
+
+    Professional Service:
+      - bullet: "**Journal Reviewer**: IEEE Transactions on Control Systems Technology; IEEE Transactions on Intelligent Vehicles; Mechanical Systems and Signal Processing; International Journal of Automotive Technology"
+      - bullet: "**Conference Reviewer**: IEEE Conference on Decision and Control (CDC)"
 
     Technical Skills:
       - label: Software
