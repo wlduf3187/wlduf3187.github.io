@@ -22,11 +22,11 @@ latest_posts:
   enabled: false
 ---
 
-I am a postdoctoral researcher at the Korea Advanced Institute of Science and Technology (KAIST), where I received my Ph.D. in Mechanical Engineering in 2026 under the supervision of Prof. Seibum B. Choi. My research focuses on vehicle dynamics and control theory, with a particular emphasis on combination vehicles such as vehicle-trailer systems.
+I am a postdoctoral researcher at the Korea Advanced Institute of Science and Technology (KAIST), where I received my Ph.D. in Mechanical Engineering in 2026 under the supervision of Prof. Seibum B. Choi. My research focuses on vehicle dynamics and control theory, with a particular emphasis on combination vehicles and stability analysis.
 
 My research interests include:
 
-- **Combination vehicle dynamics:** axle load optimization, weight distribution hitches, and trailer sway and swing detection and mitigation
+- **Combination vehicle dynamics:** axle load optimization, and trailer sway and swing detection, classification, and mitigation
 - **Stability and modal analysis:** handling diagrams, bifurcation theory, and mode classification and tracking
 - **Chassis control and automated driving:** state and parameter estimation, fault diagnosis and fault-tolerant control, and minimal risk maneuvers for heavy trucks
 
