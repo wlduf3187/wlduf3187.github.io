@@ -29,17 +29,11 @@ cv:
           Axle load optimization; trailer sway & swing detection,
           classification, and mitigation
 
-    Experience:
+    Education and Experience:
       - company: KAIST
         position: Postdoctoral Researcher
         start_date: 2026-08
         end_date: present
-      - company: Samsung Electronics
-        position: Intern, CAD-based mechanical design
-        start_date: Jan 2019
-        end_date: Feb 2019
-
-    Education:
       - institution: KAIST
         area: Mechanical Engineering
         degree: Ph.D.
@@ -61,6 +55,10 @@ cv:
         degree: B.S.
         start_date: 2015-03
         end_date: 2020-02
+      - company: Samsung Electronics
+        position: Intern, CAD-based mechanical design
+        start_date: Jan 2019
+        end_date: Feb 2019
 
     Publications:
       - title: Operating principles of weight distribution hitches and their impact on handling characteristics of vehicle-trailer systems
